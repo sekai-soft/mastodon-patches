@@ -14,11 +14,11 @@ git fetch --tags upstream
 git push --tags
 ```
 
-3. For the mastodon fork, checkout the tag for the version you want to publish, e.g. `git checkout v4.3.4`
+3. In the mastodon fork, checkout the tag for the version you want to publish, e.g. `git checkout v4.3.4`
 
-4. For the mastodon fork, checkout and switch to a new branch for the version, e.g. `git switch -c kt-4.3.4`
+4. In the mastodon fork, checkout and switch to a new branch for the version, e.g. `git switch -c kt-4.3.4`
 
-5. Open the mastodon fork in VSCode as devcontainer
+5. Open the mastodon fork in Dev Container in Visual Studio Code (VSCodium and/or 3rd-party Dev Container extensions don't work)
 
     1. Use `MASTODON_PATH=/path/to/mastodon-fork ./apply-code-patches.sh` in this repository to apply patches from previous version
 
